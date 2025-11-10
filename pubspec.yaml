@@ -1,0 +1,22 @@
+name: katalog_produk
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/kota_lama.jpg
+    - assets/images/lawang_sewu.jpg
+    - assets/images/masjid_agung.jpg
+    - assets/images/sampookong.jpg
+    - assets/images/simpang_lima.jpg
